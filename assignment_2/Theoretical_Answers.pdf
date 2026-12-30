@@ -1,0 +1,150 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5360 >>
+stream
+0.5 w
+BT /F2 17 Tf 48 794.0 Td (Data Structure - Assignment 2: Theoretical Questions) Tj ET
+BT /F1 10.5 Tf 48 761.0 Td (Question: What are the differences between Adjacency List and Adjacency Matrix representation) Tj ET
+BT /F1 10.5 Tf 48 746.9 Td (of a Graph?) Tj ET
+BT /F2 13.5 Tf 48 719.7 Td (Short definitions) Tj ET
+BT /F1 10.5 Tf 60 695.5 Td (-  Adjacency Matrix: a two-dimensional array of size V x V \(V = number of vertices\). Cell) Tj ET
+BT /F1 10.5 Tf 60 681.3 Td ([i][j] is 1 \(or the edge weight\) if there is an edge from vertex i to vertex j, and 0) Tj ET
+BT /F1 10.5 Tf 60 667.1 Td (otherwise.) Tj ET
+BT /F1 10.5 Tf 60 650.0 Td (-  Adjacency List: an array of lists with one list per vertex. The list of vertex i contains) Tj ET
+BT /F1 10.5 Tf 60 635.8 Td (only the vertices that are directly connected to i \(its neighbours\).) Tj ET
+BT /F2 13.5 Tf 48 612.6 Td (Example) Tj ET
+BT /F1 10.5 Tf 48 588.4 Td (For the undirected graph with edges \(A-B\), \(A-C\), \(B-C\):) Tj ET
+BT /F1 10.5 Tf 48 567.2 Td (Adjacency Matrix:) Tj ET
+48.0 529.5 109.8 16.5 re S
+BT /F2 8 Tf 52.0 535.0 Td () Tj ET
+157.8 529.5 129.7 16.5 re S
+BT /F2 8 Tf 161.8 535.0 Td (A) Tj ET
+287.5 529.5 129.7 16.5 re S
+BT /F2 8 Tf 291.5 535.0 Td (B) Tj ET
+417.3 529.5 129.7 16.5 re S
+BT /F2 8 Tf 421.3 535.0 Td (C) Tj ET
+48.0 513.0 109.8 16.5 re S
+BT /F1 8 Tf 52.0 518.5 Td (A) Tj ET
+157.8 513.0 129.7 16.5 re S
+BT /F1 8 Tf 161.8 518.5 Td (0) Tj ET
+287.5 513.0 129.7 16.5 re S
+BT /F1 8 Tf 291.5 518.5 Td (1) Tj ET
+417.3 513.0 129.7 16.5 re S
+BT /F1 8 Tf 421.3 518.5 Td (1) Tj ET
+48.0 496.5 109.8 16.5 re S
+BT /F1 8 Tf 52.0 502.0 Td (B) Tj ET
+157.8 496.5 129.7 16.5 re S
+BT /F1 8 Tf 161.8 502.0 Td (1) Tj ET
+287.5 496.5 129.7 16.5 re S
+BT /F1 8 Tf 291.5 502.0 Td (0) Tj ET
+417.3 496.5 129.7 16.5 re S
+BT /F1 8 Tf 421.3 502.0 Td (1) Tj ET
+48.0 480.0 109.8 16.5 re S
+BT /F1 8 Tf 52.0 485.5 Td (C) Tj ET
+157.8 480.0 129.7 16.5 re S
+BT /F1 8 Tf 161.8 485.5 Td (1) Tj ET
+287.5 480.0 129.7 16.5 re S
+BT /F1 8 Tf 291.5 485.5 Td (1) Tj ET
+417.3 480.0 129.7 16.5 re S
+BT /F1 8 Tf 421.3 485.5 Td (0) Tj ET
+BT /F1 10.5 Tf 48 470.0 Td (Adjacency List:) Tj ET
+BT /F3 10 Tf 60 448.9 Td (A -> B -> C) Tj ET
+BT /F3 10 Tf 60 435.9 Td (B -> A -> C) Tj ET
+BT /F3 10 Tf 60 422.9 Td (C -> A -> B) Tj ET
+BT /F2 13.5 Tf 48 397.9 Td (Comparison table) Tj ET
+48.0 357.1 139.7 16.5 re S
+BT /F2 8 Tf 52.0 362.6 Td (Aspect) Tj ET
+187.7 357.1 179.6 16.5 re S
+BT /F2 8 Tf 191.7 362.6 Td (Adjacency Matrix) Tj ET
+367.4 357.1 179.6 16.5 re S
+BT /F2 8 Tf 371.4 362.6 Td (Adjacency List) Tj ET
+48.0 340.6 139.7 16.5 re S
+BT /F1 8 Tf 52.0 346.1 Td (Space complexity) Tj ET
+187.7 340.6 179.6 16.5 re S
+BT /F1 8 Tf 191.7 346.1 Td (O\(V^2\), always, even with few edges) Tj ET
+367.4 340.6 179.6 16.5 re S
+BT /F1 8 Tf 371.4 346.1 Td (O\(V + E\), grows only with real edges) Tj ET
+48.0 324.1 139.7 16.5 re S
+BT /F1 8 Tf 52.0 329.6 Td (Check if edge \(u, v\) exists) Tj ET
+187.7 324.1 179.6 16.5 re S
+BT /F1 8 Tf 191.7 329.6 Td (O\(1\), direct cell lookup) Tj ET
+367.4 324.1 179.6 16.5 re S
+BT /F1 8 Tf 371.4 329.6 Td (O\(degree of u\), must scan u's list) Tj ET
+48.0 307.6 139.7 16.5 re S
+BT /F1 8 Tf 52.0 313.1 Td (Visit all neighbours of a vertex) Tj ET
+187.7 307.6 179.6 16.5 re S
+BT /F1 8 Tf 191.7 313.1 Td (O\(V\), scan the whole row) Tj ET
+367.4 307.6 179.6 16.5 re S
+BT /F1 8 Tf 371.4 313.1 Td (O\(degree of u\), only real neighbours) Tj ET
+48.0 291.1 139.7 16.5 re S
+BT /F1 8 Tf 52.0 296.6 Td (Add a vertex) Tj ET
+187.7 291.1 179.6 16.5 re S
+BT /F1 8 Tf 191.7 296.6 Td (O\(V^2\), the matrix must be rebuilt bigger) Tj ET
+367.4 291.1 179.6 16.5 re S
+BT /F1 8 Tf 371.4 296.6 Td (O\(1\), add one empty list) Tj ET
+48.0 274.6 139.7 16.5 re S
+BT /F1 8 Tf 52.0 280.1 Td (Add an edge) Tj ET
+187.7 274.6 179.6 16.5 re S
+BT /F1 8 Tf 191.7 280.1 Td (O\(1\)) Tj ET
+367.4 274.6 179.6 16.5 re S
+BT /F1 8 Tf 371.4 280.1 Td (O\(1\)) Tj ET
+48.0 258.1 139.7 16.5 re S
+BT /F1 8 Tf 52.0 263.6 Td (Remove an edge) Tj ET
+187.7 258.1 179.6 16.5 re S
+BT /F1 8 Tf 191.7 263.6 Td (O\(1\)) Tj ET
+367.4 258.1 179.6 16.5 re S
+BT /F1 8 Tf 371.4 263.6 Td (O\(degree of u\), must find it in the list) Tj ET
+48.0 241.6 139.7 16.5 re S
+BT /F1 8 Tf 52.0 247.1 Td (Best for) Tj ET
+187.7 241.6 179.6 16.5 re S
+BT /F1 8 Tf 191.7 247.1 Td (Dense graphs \(many edges\)) Tj ET
+367.4 241.6 179.6 16.5 re S
+BT /F1 8 Tf 371.4 247.1 Td (Sparse graphs \(few edges\)) Tj ET
+48.0 225.1 139.7 16.5 re S
+BT /F1 8 Tf 52.0 230.6 Td (Implementation) Tj ET
+187.7 225.1 179.6 16.5 re S
+BT /F1 8 Tf 191.7 230.6 Td (Very simple, just a 2D array) Tj ET
+367.4 225.1 179.6 16.5 re S
+BT /F1 8 Tf 371.4 230.6 Td (Slightly more code, array of lists) Tj ET
+BT /F2 13.5 Tf 48 209.1 Td (Which one should we choose?) Tj ET
+BT /F1 10.5 Tf 60 184.9 Td (-  Adjacency List is the better default for most real graphs, because real graphs are) Tj ET
+BT /F1 10.5 Tf 60 170.7 Td (usually sparse \(E is much smaller than V^2\). It saves memory and makes traversals such as) Tj ET
+BT /F1 10.5 Tf 60 156.6 Td (BFS and DFS faster: O\(V + E\) instead of O\(V^2\).) Tj ET
+BT /F1 10.5 Tf 60 139.4 Td (-  Adjacency Matrix is better when the graph is dense, when we frequently need to check "is) Tj ET
+BT /F1 10.5 Tf 60 125.2 Td (there an edge between u and v?" in O\(1\), or when the number of vertices is small and) Tj ET
+BT /F1 10.5 Tf 60 111.0 Td (simplicity matters more than memory.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5886
+%%EOF
