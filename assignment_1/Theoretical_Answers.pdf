@@ -1,0 +1,167 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5067 >>
+stream
+0.5 w
+BT /F2 17 Tf 48 794.0 Td (Data Structure - Assignment 1: Theoretical Questions) Tj ET
+BT /F1 10.5 Tf 48 761.0 Td (Question: What are the differences between Singly Linked List, Circular Linked List, and Doubly) Tj ET
+BT /F1 10.5 Tf 48 746.9 Td (Linked List in the following aspects: uses of each one, cons of each one, and pros of each one?) Tj ET
+BT /F2 13.5 Tf 48 719.7 Td (Short definitions) Tj ET
+BT /F1 10.5 Tf 60 695.5 Td (-  Singly Linked List: each node stores data and one reference \(next\) to the following node.) Tj ET
+BT /F1 10.5 Tf 60 681.3 Td (The last node points to null.) Tj ET
+BT /F1 10.5 Tf 60 664.1 Td (-  Circular Linked List: like a singly linked list, but the last node points back to the) Tj ET
+BT /F1 10.5 Tf 60 650.0 Td (first node instead of null, forming a circle with no end.) Tj ET
+BT /F1 10.5 Tf 60 632.8 Td (-  Doubly Linked List: each node stores data and two references: next \(the following node\)) Tj ET
+BT /F1 10.5 Tf 60 618.6 Td (and prev \(the previous node\). The first node's prev and the last node's next are null.) Tj ET
+BT /F2 13.5 Tf 48 595.4 Td (Comparison table) Tj ET
+48.0 554.7 109.8 16.5 re S
+BT /F2 8 Tf 52.0 560.2 Td (Aspect) Tj ET
+157.8 554.7 129.7 16.5 re S
+BT /F2 8 Tf 161.8 560.2 Td (Singly Linked List) Tj ET
+287.5 554.7 129.7 16.5 re S
+BT /F2 8 Tf 291.5 560.2 Td (Circular Linked List) Tj ET
+417.3 554.7 129.7 16.5 re S
+BT /F2 8 Tf 421.3 560.2 Td (Doubly Linked List) Tj ET
+48.0 538.2 109.8 16.5 re S
+BT /F1 8 Tf 52.0 543.7 Td (References per node) Tj ET
+157.8 538.2 129.7 16.5 re S
+BT /F1 8 Tf 161.8 543.7 Td (One \(next\)) Tj ET
+287.5 538.2 129.7 16.5 re S
+BT /F1 8 Tf 291.5 543.7 Td (One \(next\)) Tj ET
+417.3 538.2 129.7 16.5 re S
+BT /F1 8 Tf 421.3 543.7 Td (Two \(next and prev\)) Tj ET
+48.0 521.7 109.8 16.5 re S
+BT /F1 8 Tf 52.0 527.2 Td (Last node points to) Tj ET
+157.8 521.7 129.7 16.5 re S
+BT /F1 8 Tf 161.8 527.2 Td (null) Tj ET
+287.5 521.7 129.7 16.5 re S
+BT /F1 8 Tf 291.5 527.2 Td (The first node) Tj ET
+417.3 521.7 129.7 16.5 re S
+BT /F1 8 Tf 421.3 527.2 Td (null) Tj ET
+48.0 505.2 109.8 16.5 re S
+BT /F1 8 Tf 52.0 510.7 Td (Traversal direction) Tj ET
+157.8 505.2 129.7 16.5 re S
+BT /F1 8 Tf 161.8 510.7 Td (Forward only) Tj ET
+287.5 505.2 129.7 16.5 re S
+BT /F1 8 Tf 291.5 510.7 Td (Forward, can loop forever) Tj ET
+417.3 505.2 129.7 16.5 re S
+BT /F1 8 Tf 421.3 510.7 Td (Forward and backward) Tj ET
+48.0 488.7 109.8 16.5 re S
+BT /F1 8 Tf 52.0 494.2 Td (Memory per node) Tj ET
+157.8 488.7 129.7 16.5 re S
+BT /F1 8 Tf 161.8 494.2 Td (Lowest) Tj ET
+287.5 488.7 129.7 16.5 re S
+BT /F1 8 Tf 291.5 494.2 Td (Lowest) Tj ET
+417.3 488.7 129.7 16.5 re S
+BT /F1 8 Tf 421.3 494.2 Td (Highest \(extra prev reference\)) Tj ET
+48.0 461.7 109.8 27.0 re S
+BT /F1 8 Tf 52.0 477.7 Td (Reaching the previous) Tj ET
+BT /F1 8 Tf 52.0 467.2 Td (node) Tj ET
+157.8 461.7 129.7 27.0 re S
+BT /F1 8 Tf 161.8 477.7 Td (Must restart from the head) Tj ET
+287.5 461.7 129.7 27.0 re S
+BT /F1 8 Tf 291.5 477.7 Td (Must go almost full circle) Tj ET
+417.3 461.7 129.7 27.0 re S
+BT /F1 8 Tf 421.3 477.7 Td (Directly through prev) Tj ET
+48.0 445.2 109.8 16.5 re S
+BT /F1 8 Tf 52.0 450.7 Td (Deleting a known node) Tj ET
+157.8 445.2 129.7 16.5 re S
+BT /F1 8 Tf 161.8 450.7 Td (Needs the previous node) Tj ET
+287.5 445.2 129.7 16.5 re S
+BT /F1 8 Tf 291.5 450.7 Td (Needs the previous node) Tj ET
+417.3 445.2 129.7 16.5 re S
+BT /F1 8 Tf 421.3 450.7 Td (Easy, prev is known) Tj ET
+BT /F2 13.5 Tf 48 429.2 Td (Uses of each one) Tj ET
+BT /F1 10.5 Tf 48 405.0 Td (Singly Linked List) Tj ET
+BT /F1 10.5 Tf 60 383.8 Td (-  Implementing stacks and queues.) Tj ET
+BT /F1 10.5 Tf 60 366.6 Td (-  Simple dynamic lists where we mostly move forward, such as a list of tasks processed in) Tj ET
+BT /F1 10.5 Tf 60 352.5 Td (order.) Tj ET
+BT /F1 10.5 Tf 60 335.3 Td (-  Undo history in simple form, and adjacency lists in graphs.) Tj ET
+BT /F1 10.5 Tf 48 318.1 Td (Circular Linked List) Tj ET
+BT /F1 10.5 Tf 60 296.9 Td (-  Round-robin scheduling, where the CPU gives each process a turn in a cycle.) Tj ET
+BT /F1 10.5 Tf 60 279.8 Td (-  Circular buffers and repeating playlists \(after the last song, play the first again\).) Tj ET
+BT /F1 10.5 Tf 60 262.6 Td (-  Multiplayer games where turns pass from player to player in a circle.) Tj ET
+BT /F1 10.5 Tf 60 245.4 Td (-  Any process that must keep cycling through the same items without reaching an end.) Tj ET
+BT /F1 10.5 Tf 48 228.2 Td (Doubly Linked List) Tj ET
+BT /F1 10.5 Tf 60 207.1 Td (-  Browser back/forward navigation and undo/redo in editors, where we move in both) Tj ET
+BT /F1 10.5 Tf 60 192.9 Td (directions.) Tj ET
+BT /F1 10.5 Tf 60 175.7 Td (-  Music players with previous/next track buttons.) Tj ET
+BT /F1 10.5 Tf 60 158.5 Td (-  LRU cache implementation, where nodes are moved and deleted from the middle frequently.) Tj ET
+BT /F1 10.5 Tf 60 141.4 Td (-  Deques \(double-ended queues\).) Tj ET
+BT /F2 13.5 Tf 48 118.2 Td (Pros of each one) Tj ET
+BT /F1 10.5 Tf 48 94.0 Td (Singly Linked List) Tj ET
+BT /F1 10.5 Tf 60 72.8 Td (-  Simple to implement and understand.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2457 >>
+stream
+0.5 w
+BT /F1 10.5 Tf 60 794.0 Td (-  Uses less memory per node than a doubly linked list.) Tj ET
+BT /F1 10.5 Tf 60 776.8 Td (-  Insertion and deletion at the head are O\(1\); size can grow and shrink dynamically, unlike) Tj ET
+BT /F1 10.5 Tf 60 762.7 Td (an array.) Tj ET
+BT /F1 10.5 Tf 48 745.5 Td (Circular Linked List) Tj ET
+BT /F1 10.5 Tf 60 724.3 Td (-  No null end: from any node we can reach every other node.) Tj ET
+BT /F1 10.5 Tf 60 707.1 Td (-  We can start traversal from any node and go around the whole list.) Tj ET
+BT /F1 10.5 Tf 60 690.0 Td (-  Keeping only a tail reference gives O\(1\) access to both the tail and the head) Tj ET
+BT /F1 10.5 Tf 60 675.8 Td (\(tail.next\), so adding at either end is O\(1\).) Tj ET
+BT /F1 10.5 Tf 48 658.6 Td (Doubly Linked List) Tj ET
+BT /F1 10.5 Tf 60 637.4 Td (-  Traversal in both directions.) Tj ET
+BT /F1 10.5 Tf 60 620.3 Td (-  Deleting a node is easier because the previous node is known through prev.) Tj ET
+BT /F1 10.5 Tf 60 603.1 Td (-  Insertion before a known node is O\(1\) once the node is reached.) Tj ET
+BT /F2 13.5 Tf 48 579.9 Td (Cons of each one) Tj ET
+BT /F1 10.5 Tf 48 555.7 Td (Singly Linked List) Tj ET
+BT /F1 10.5 Tf 60 534.5 Td (-  Cannot traverse backward; reaching the previous node means starting again from the head.) Tj ET
+BT /F1 10.5 Tf 60 517.3 Td (-  Deleting a node requires finding its predecessor first.) Tj ET
+BT /F1 10.5 Tf 60 500.2 Td (-  No random access: reaching the element at position i takes O\(i\) steps.) Tj ET
+BT /F1 10.5 Tf 48 483.0 Td (Circular Linked List) Tj ET
+BT /F1 10.5 Tf 60 461.8 Td (-  Traversal must be controlled carefully \(count the nodes or compare with the head\),) Tj ET
+BT /F1 10.5 Tf 60 447.6 Td (otherwise it loops forever.) Tj ET
+BT /F1 10.5 Tf 60 430.5 Td (-  More complex to implement correctly; a small mistake breaks the circle or creates an) Tj ET
+BT /F1 10.5 Tf 60 416.3 Td (infinite loop.) Tj ET
+BT /F1 10.5 Tf 60 399.1 Td (-  Still forward-only, so reaching the previous node is slow.) Tj ET
+BT /F1 10.5 Tf 48 381.9 Td (Doubly Linked List) Tj ET
+BT /F1 10.5 Tf 60 360.8 Td (-  Uses more memory because every node stores an extra prev reference.) Tj ET
+BT /F1 10.5 Tf 60 343.6 Td (-  Insertion and deletion must update more references, so the code is more complex and more) Tj ET
+BT /F1 10.5 Tf 60 329.4 Td (error-prone.) Tj ET
+BT /F1 10.5 Tf 60 312.2 Td (-  Still no random access; reaching position i takes O\(i\) steps.) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005599 00000 n 
+0000005745 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+8254
+%%EOF
